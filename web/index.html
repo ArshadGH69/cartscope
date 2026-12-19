@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore sales, customer retention, product margins and 55 SQL reports from a simulated Indian online store.">
+<meta name="theme-color" content="#057967">
+<title>CartScope · E-commerce analytics</title>
+<style>
+@font-face{font-family:Inter;font-weight:100 900;src:url(data:font/woff2;base64,@@FONT@@) format('woff2')}
+@@CSS@@
+</style>
+</head>
+<body>
+<header><div class="wrap topbar">
+<a href="#overview" class="logo" aria-label="CartScope home">
+<svg width="37" height="37" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+<rect x="1" y="1" width="38" height="38" rx="12" fill="#057967"/>
+<path d="M10 18h4v12h-4zm8 3h4v9h-4zm8-8h4v17h-4z" fill="white"/>
+<path d="m10 13 7.5-4.5L22 12l8-5" stroke="#90ebbd" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>CartScope</a>
+<nav aria-label="Main"></nav>
+<div class="source"><span></span>MySQL · Sample data</div>
+<button type="button" class="icon-button" id="help" title="About the data" aria-label="About the data">?</button>
+</div></header>
+<main class="wrap">
+<section id="heading"></section>
+<div id="content"><p class="loading">Loading sales data…</p></div>
+</main>
+<footer class="wrap"><span>CartScope · E-Commerce Sales &amp; Customer Analytics</span><button class="link" id="definitions">Sample data &amp; metric definitions</button></footer>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modal-top"><h2 id="modal-title"></h2><button id="close" aria-label="Close" class="icon-button">×</button></div><div id="modal-body"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script id="payload" type="application/octet-stream">@@DATA@@</script>
+<script>@@JS@@</script></body>
+</html>
