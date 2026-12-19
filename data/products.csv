@@ -1,0 +1,81 @@
+product_id,product_name,category,list_price,unit_cost
+1,Wireless Earbuds Core,Electronics,1699,1000
+2,USB-C Hub Core,Electronics,1299,721
+3,Bluetooth Speaker Core,Electronics,2199,1252
+4,Smart Band Core,Electronics,1899,755
+5,Power Bank Core,Electronics,1199,601
+6,Desk Lamp Core,Electronics,999,724
+7,Webcam Core,Electronics,1599,1000
+8,Wireless Mouse Core,Electronics,799,467
+9,Wireless Earbuds Plus,Electronics,2294,1391
+10,USB-C Hub Plus,Electronics,1754,1090
+11,Bluetooth Speaker Plus,Electronics,2969,2047
+12,Smart Band Plus,Electronics,2564,1356
+13,Power Bank Plus,Electronics,1619,701
+14,Desk Lamp Plus,Electronics,1349,649
+15,Webcam Plus,Electronics,2159,1474
+16,Wireless Mouse Plus,Electronics,1079,750
+17,Canvas Sneakers Core,Fashion,1499,1066
+18,Denim Jacket Core,Fashion,1799,829
+19,Cotton Shirt Core,Fashion,999,447
+20,Everyday Backpack Core,Fashion,1399,662
+21,Running Shoes Core,Fashion,1999,1421
+22,Crewneck T-shirt Core,Fashion,599,283
+23,Crossbody Bag Core,Fashion,899,610
+24,Linen Trousers Core,Fashion,1199,496
+25,Canvas Sneakers Plus,Fashion,2024,889
+26,Denim Jacket Plus,Fashion,2429,955
+27,Cotton Shirt Plus,Fashion,1349,745
+28,Everyday Backpack Plus,Fashion,1889,808
+29,Running Shoes Plus,Fashion,2699,1550
+30,Crewneck T-shirt Plus,Fashion,809,377
+31,Crossbody Bag Plus,Fashion,1214,803
+32,Linen Trousers Plus,Fashion,1619,649
+33,Cotton Bedsheet Core,Home,1199,598
+34,Coffee Maker Core,Home,1799,868
+35,Ceramic Mug Set Core,Home,649,338
+36,Table Lamp Core,Home,1099,725
+37,Storage Basket Core,Home,799,377
+38,Throw Blanket Core,Home,1499,998
+39,Wall Clock Core,Home,899,489
+40,Water Bottle Core,Home,549,356
+41,Cotton Bedsheet Plus,Home,1619,1014
+42,Coffee Maker Plus,Home,2429,1684
+43,Ceramic Mug Set Plus,Home,876,563
+44,Table Lamp Plus,Home,1484,723
+45,Storage Basket Plus,Home,1079,494
+46,Throw Blanket Plus,Home,2024,960
+47,Wall Clock Plus,Home,1214,610
+48,Water Bottle Plus,Home,741,473
+49,Yoga Mat Core,Sports,899,621
+50,Training Gloves Core,Sports,749,429
+51,Dumbbell Set Core,Sports,1799,945
+52,Gym Duffel Core,Sports,1149,811
+53,Resistance Bands Core,Sports,799,544
+54,Skipping Rope Core,Sports,449,176
+55,Cricket Bat Core,Sports,1549,1055
+56,Foam Roller Core,Sports,999,496
+57,Yoga Mat Plus,Sports,1214,709
+58,Training Gloves Plus,Sports,1011,487
+59,Dumbbell Set Plus,Sports,2429,1109
+60,Gym Duffel Plus,Sports,1551,864
+61,Resistance Bands Plus,Sports,1079,706
+62,Skipping Rope Plus,Sports,606,375
+63,Cricket Bat Plus,Sports,2091,850
+64,Foam Roller Plus,Sports,1349,568
+65,Daily Sunscreen Core,Beauty,649,332
+66,Face Cleanser Core,Beauty,449,322
+67,Hydrating Serum Core,Beauty,899,500
+68,Hair Conditioner Core,Beauty,549,381
+69,Body Lotion Core,Beauty,599,307
+70,Night Cream Core,Beauty,999,612
+71,Travel Kit Core,Beauty,1149,602
+72,Lip Balm Set Core,Beauty,449,254
+73,Daily Sunscreen Plus,Beauty,876,549
+74,Face Cleanser Plus,Beauty,606,311
+75,Hydrating Serum Plus,Beauty,1214,737
+76,Hair Conditioner Plus,Beauty,741,381
+77,Body Lotion Plus,Beauty,809,497
+78,Night Cream Plus,Beauty,1349,598
+79,Travel Kit Plus,Beauty,1551,741
+80,Lip Balm Set Plus,Beauty,606,351
