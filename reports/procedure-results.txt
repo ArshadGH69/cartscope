@@ -1,0 +1,34 @@
+channel	orders	buyers	revenue	avg_order_value
+Mobile app	1185	927	3748730.00	3163.49
+Website	933	767	3029210.00	3246.74
+Marketplace	505	450	1676070.00	3318.95
+customer_id	display_name	joined_on	city	region	first_order	last_order	purchases	lifetime_spend
+3304	Shopper 3304	2024-10-11	Kolkata	East	2024-12-01 00:40:37	2026-11-25 07:43:33	25	71998.00
+order_id	ordered_at	channel	method	revenue
+17460	2026-11-25 07:43:33	Marketplace	Net banking	1759.00
+15808	2026-10-10 12:14:07	Website	Card	2227.00
+15401	2026-09-29 11:28:33	Mobile app	Card	4692.00
+13018	2026-07-03 20:58:23	Website	Cash on delivery	1943.00
+11802	2026-05-16 05:15:56	Mobile app	UPI	4983.00
+10632	2026-04-03 13:36:35	Mobile app	UPI	3742.00
+9692	2026-02-27 19:46:03	Website	UPI	549.00
+9690	2026-02-27 19:00:17	Mobile app	Net banking	2867.00
+8371	2026-01-05 17:34:56	Mobile app	Card	3878.00
+8295	2026-01-02 15:39:58	Marketplace	Card	1299.00
+8190	2025-12-28 20:59:00	Marketplace	UPI	2087.00
+7609	2025-12-03 07:54:22	Mobile app	UPI	4947.00
+7220	2025-11-17 15:16:59	Mobile app	Cash on delivery	1943.00
+6572	2025-10-25 03:01:00	Mobile app	Cash on delivery	741.00
+6249	2025-10-13 20:10:39	Marketplace	Card	2620.00
+5571	2025-09-14 21:02:50	Website	Cash on delivery	4317.00
+4098	2025-07-13 07:38:01	Website	UPI	3085.00
+2817	2025-05-08 23:47:29	Mobile app	UPI	5293.00
+1483	2025-03-02 23:53:51	Marketplace	Net banking	5724.00
+1165	2025-02-11 17:59:35	Mobile app	UPI	1347.00
+1004	2025-02-02 14:55:46	Mobile app	UPI	1358.00
+612	2025-01-07 19:13:39	Mobile app	Card	3642.00
+513	2025-01-01 01:41:09	Website	Card	2958.00
+85	2024-12-06 07:12:08	Mobile app	Card	2698.00
+1	2024-12-01 00:40:37	Marketplace	UPI	1299.00
+order_id	previous_status	new_status	changed_at
+17488	Processing	Cancelled	2026-12-18 06:34:17

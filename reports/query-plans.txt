@@ -1,0 +1,14 @@
+EXPLAIN
+-> Aggregate: count(0)  (cost=1852 rows=1) (actual time=17.3..17.3 rows=1 loops=1)
+    -> Filter: ((orders.`status` = 'Delivered') and (orders.ordered_at >= TIMESTAMP'2026-11-01 00:00:00') and (orders.ordered_at < TIMESTAMP'2026-11-08 00:00:00'))  (cost=1804 rows=474) (actual time=16.9..17.3 rows=214 loops=1)
+        -> Table scan on orders  (cost=1804 rows=17074) (actual time=3.15..14.6 rows=17637 loops=1)
+
+EXPLAIN
+-> Aggregate: count(0)  (cost=65.5 rows=1) (actual time=0.0997..0.0998 rows=1 loops=1)
+    -> Filter: ((orders.`status` = 'Delivered') and (orders.ordered_at >= TIMESTAMP'2026-11-01 00:00:00') and (orders.ordered_at < TIMESTAMP'2026-11-08 00:00:00'))  (cost=44.1 rows=214) (actual time=0.042..0.0903 rows=214 loops=1)
+        -> Covering index range scan on orders using ix_orders_status_date over (status = 'Delivered' AND '2026-11-01 00:00:00' <= ordered_at < '2026-11-08 00:00:00')  (cost=44.1 rows=214) (actual time=0.0399..0.0537 rows=214 loops=1)
+
+EXPLAIN
+-> Limit: 5 row(s)  (cost=4.05 rows=5) (actual time=0.0187..0.0199 rows=5 loops=1)
+    -> Covering index lookup on orders using ix_orders_buyer_date (customer_id=3304) (reverse)  (cost=4.05 rows=30) (actual time=0.0179..0.0189 rows=5 loops=1)
+

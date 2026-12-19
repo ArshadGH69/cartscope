@@ -1,0 +1,21 @@
+test_01_table_counts (__main__.CartScopeTests.test_01_table_counts) ... ok
+test_02_payment_reconciliation (__main__.CartScopeTests.test_02_payment_reconciliation) ... ok
+test_03_matching_states (__main__.CartScopeTests.test_03_matching_states) ... ok
+test_04_no_double_counting (__main__.CartScopeTests.test_04_no_double_counting) ... ok
+test_05_default_dashboard (__main__.CartScopeTests.test_05_default_dashboard) ... ok
+test_06_join_and_review_dates (__main__.CartScopeTests.test_06_join_and_review_dates) ... ok
+test_07_duplicate_payment (__main__.CartScopeTests.test_07_duplicate_payment) ... ok
+test_08_missing_customer (__main__.CartScopeTests.test_08_missing_customer) ... ok
+test_09_bad_discount (__main__.CartScopeTests.test_09_bad_discount) ... ok
+test_10_invalid_rating (__main__.CartScopeTests.test_10_invalid_rating) ... ok
+test_11_review_trigger (__main__.CartScopeTests.test_11_review_trigger) ... ok
+test_12_audit_trigger (__main__.CartScopeTests.test_12_audit_trigger) ... ok
+test_13_date_procedure (__main__.CartScopeTests.test_13_date_procedure) ... ok
+test_14_invalid_range (__main__.CartScopeTests.test_14_invalid_range) ... ok
+test_15_customer_procedure (__main__.CartScopeTests.test_15_customer_procedure) ... ok
+test_16_full_library (__main__.CartScopeTests.test_16_full_library) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 10.552s
+
+OK
