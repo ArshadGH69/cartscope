@@ -1,6 +1,6 @@
 # CartScope · E-Commerce Sales & Customer Analytics
 
-[Live dashboard](https://cartscope-analytics.vigilantseal256.chatgpt.site) · [55 SQL queries](sql/05_analysis.sql) · [Database schema](sql/01_schema.sql) · [Execution plans](reports/query-plans.txt)
+[Live dashboard](https://arshadgh69.github.io/cartscope/) · [55 SQL queries](sql/05_analysis.sql) · [Database schema](sql/01_schema.sql) · [Execution plans](reports/query-plans.txt)
 
 CartScope uses **MySQL 8.4** to analyse 17,637 simulated orders from 16 Indian cities. Explore product margins, returning customers, refunds and monthly sales through an interactive dashboard. The dataset covers December 2024 through November 2026. All customer records are fictional.
 
@@ -18,7 +18,7 @@ These findings describe the simulated dataset. The dashboard initially shows the
 
 ## Try it
 
-Open [the live demo](https://cartscope-analytics.vigilantseal256.chatgpt.site) or download the project and open **docs/index.html** in a recent browser. No database account is needed to explore the saved results.
+Open [the live demo](https://arshadgh69.github.io/cartscope/) or download the project and open **docs/index.html** in a recent browser. No database account is needed to explore the saved results.
 
 1. Filter by region or sales channel. Compare revenue with the preceding period.
 2. Select a category in the chart, then open a product for its channel breakdown.
